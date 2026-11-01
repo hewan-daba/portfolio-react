@@ -129,6 +129,9 @@ header{
   font-weight: 100;
   font-size: 16px;
 }
+#ind-work {
+  display: none;
+}
 .contact{
   font-family: "Bricolage Grotesque", "Instrument Sans", system-ui, sans-serif;
   background-color:  var(--bg);
@@ -913,7 +916,43 @@ header{
     font-weight: 500;
     border-bottom: 1px solid #2b1a1d;
   }
-
+  #ind-work{
+    display: inline-flex;
+  }
+  /* #ind-work a{
+    font-family: "Bricolage Grotesque", "Instrument Sans", system-ui, sans-serif;;
+    text-align: center;
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+  }
+  #ind-work.active{
+    color: #ff0000;             
+  } */
+  #ind-work{
+  background-color:  var(--bg);
+  border: 1px solid red; 
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin-top: 0;
+  /* position:fixed; */
+  /* left: 84%; */
+  }
+  #ind-work a{
+    font-family: "Bricolage Grotesque", "Instrument Sans", system-ui, sans-serif;
+    text-decoration: none;
+    color: white;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  #ind-work:hover{
+    background: linear-gradient(
+      90deg,
+      #000000,
+      #9A1B1B
+    );
+  }
   /* Get In Touch at the bottom, full width */
   .contact {
     box-sizing: border-box;

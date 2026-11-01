@@ -71,7 +71,6 @@ function Navbar() {
             <NavLink to="/about"onClick={close}>About</NavLink>
             <NavLink to="/works"onClick={close}>Works</NavLink>
           </nav>
-
           <a href={contactHref} className="contact" onClick={handleContactClick}>
             <ShiningHeadline baseColor="white" shineColor="#ff0000" duration={3}>
               Get In Touch

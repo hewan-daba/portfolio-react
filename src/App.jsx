@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Routes, Route } from "react-router-dom";
+import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import RippleGrid from "./RippleGrid";
 import Navbar from "./Navbar";
 import AboutT from "./AboutT";
@@ -132,7 +133,7 @@ function ServiceViz({ type, labels }) {
       {visual}
       <div className="cin-acts">
         {labels.map((label, n) => (
-          <span key={label} style={{ "--i": n }}>{label}</span>
+          <span key={`${label}-${n}`} style={{ "--i": n }}>{label}</span>
         ))}
       </div>
     </>
@@ -352,7 +353,6 @@ function Home() {
                       </span>
                     ))}
                   </div>
-
                   <div className="hero-side hero-right">
                     {"FOOTAGE".split("").map((letter, index) => (
                       <span
@@ -404,6 +404,9 @@ function Home() {
             </div>
           </div>
         </section>
+        <button id="ind-work">
+            <NavLink to="/works">VIEW MY WORK</NavLink>
+        </button>
         <section className="services cinema" ref={servicesRef}>
           {SERVICES.map((service, index) => (
             <ScrollService
