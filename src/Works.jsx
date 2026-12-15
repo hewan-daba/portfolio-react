@@ -97,19 +97,21 @@ const myWorks = [
 ];
 
 const myVideos = [
-  { id: "v1", src:"/videos/instaPost01.mp4", title:"Reel"},
-  { id: "v2", src:"/videos/instaPost2.mp4", title:"Reel"},
-  { id: "v3", src: "/videos/calander.mp4", title: "Brand promo" },
-  { id: "v4", src: "/videos/company.mp4", title: "Edit reel" },
-  { id: "v5", src: "/videos/illegal.mp4", title: "Motion piece" },
-  { id: "v6", src: "/videos/createnewedit.mp4", title: "Short film" },
-  { id: "v7", src: "/videos/callme.mp4", title: "Short film" },
-  { id: "v8", src: "/videos/firstedit.mp4", title: "Short film" },
-  { id: "v9", src: "/videos/imangazi.mp4", title: "Short film" },
-  { id: "v10", src: "/videos/linkedinport.mp4", title: "Short film" },
-  { id: "v11", src: "/videos/paper.mp4", title: "Short film" },
-  { id: "v12", src: "/videos/parlama.mp4", title: "Short film" },
-  { id: "v13", src: "/videos/youtube.mp4", title: "Short film" },
+  { id: "v1", src:"/videos/pailet22.mp4", title:"advertisement"},
+  { id: "v2", src:"/videos/postIt.mp4", title:"Brand promo"},
+  { id: "v3", src:"/videos/instaPost01.mp4", title:"Reel"},
+  { id: "v4", src:"/videos/instaPost2.mp4", title:"Reel"},
+  { id: "v5", src: "/videos/calander.mp4", title: "Brand promo" },
+  { id: "v6", src: "/videos/company.mp4", title: "Edit reel" },
+  { id: "v7", src: "/videos/illegal.mp4", title: "Motion piece" },
+  { id: "v8", src: "/videos/createnewedit.mp4", title: "Short film" },
+  { id: "v9", src: "/videos/callme.mp4", title: "Short film" },
+  { id: "v10", src: "/videos/firstedit.mp4", title: "Short film" },
+  { id: "v11", src: "/videos/imangazi.mp4", title: "Short film" },
+  { id: "v12", src: "/videos/linkedinport.mp4", title: "Short film" },
+  { id: "v13", src: "/videos/paper.mp4", title: "Short film" },
+  { id: "v14", src: "/videos/parlama.mp4", title: "Short film" },
+  { id: "v15", src: "/videos/youtube.mp4", title: "Short film" },
 
 ];
 
