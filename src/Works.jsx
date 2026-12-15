@@ -97,8 +97,8 @@ const myWorks = [
 ];
 
 const myVideos = [
-  { id: "v1", src:"/videos/pailet22.mp4", title:"advertisement"},
-  { id: "v2", src:"/videos/postIt.mp4", title:"Brand promo"},
+  { id: "v1", src: "/videos/Pailet22.mp4", title: "advertisement" },
+  { id: "v2", src: "/videos/PostIt.mp4", title: "Brand promo" },
   { id: "v3", src:"/videos/instaPost01.mp4", title:"Reel"},
   { id: "v4", src:"/videos/instaPost2.mp4", title:"Reel"},
   { id: "v5", src: "/videos/calander.mp4", title: "Brand promo" },
@@ -112,7 +112,6 @@ const myVideos = [
   { id: "v13", src: "/videos/paper.mp4", title: "Short film" },
   { id: "v14", src: "/videos/parlama.mp4", title: "Short film" },
   { id: "v15", src: "/videos/youtube.mp4", title: "Short film" },
-
 ];
 
 const pad = (n) => String(n).padStart(2, "0");
