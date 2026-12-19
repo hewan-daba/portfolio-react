@@ -4,7 +4,6 @@ import Footer from "./Footer";
 import "./Works.css";
 import VideoReelGrid from "./VideosReelGrid";
 import HorizonSlatCarousel from "./HorizonSlatCarousel";
-import AuroraGradient from "./AuroraGradient";
 
 const myWorks = [
   {
@@ -127,14 +126,8 @@ function Works() {
 
   return (
     <div className="wk-root">
-      {/* aurora stays fixed behind the whole page */}
-      <div className="aurora-background">
-        <AuroraGradient />
-      </div>
 
       <div className="wk-layer">
-        <Navbar />
-
         <div className="works-page">
           <div className="wk-wrap">
             <section className="wk-hero">

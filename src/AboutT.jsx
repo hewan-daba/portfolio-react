@@ -25,7 +25,6 @@ const Arrow = () => (
 function AboutT() {
   return (
     <div className="about-root">
-      <Navbar />
       <div className="about-page">
         <section className="hero">
           <div className="photo-frame">
@@ -119,28 +118,7 @@ function AboutT() {
             </div>
           </div>
         </div>
-        <div className="work-flow">
-          <h3>My workflow</h3>
-          <p>From raw footage to final delivery, each tool has a clear job.</p>
-          <div className="work-flow-cat">
-            <div className="work-flow-cats">
-              <h4>Shape the story</h4>
-              <p>Premiere Pro: trimming, cuts, pacing, and transitions build the structure.</p>
-            </div>
-            <div className="work-flow-cats">
-              <h4>Bring it to life</h4>
-              <p>After Effects: motion graphics, animated type, and effects add energy and clarity.</p>
-            </div>
-            <div className="work-flow-cats">
-              <h4>Design the details</h4>
-              <p>Photoshop and Illustrator: supporting visuals, thumbnails, and logos keep everything consistent.</p>
-            </div>
-            <div className="work-flow-cats">
-              <h4>Finish and polish</h4>
-              <p>Color grading, sound design, and music pull it together into a final cut.</p>
-            </div>
-          </div>
-        </div>
+        
         <div className="tools">
           <h3>Software Proficiency</h3>
           <div className="tool-marquee">
@@ -156,61 +134,6 @@ function AboutT() {
                 </div>
               ))}
             </div>
-          </div>
-        </div>
-        <div className="power">
-          <h3>Timing, rhythm, visual<br /> consistency, and sound<br /> all count.</h3>
-          <div className="power-cat">
-            <div className="power-cats">
-              <h4>Story first</h4>
-              <p>
-                <span className="txt-full">Every project starts with what you want the audience to feel and understand.</span>
-                <span className="txt-short">Start with what the audience should feel.</span>
-              </p>
-            </div>
-            <div className="power-cats">
-              <h4>Detail always</h4>
-              <p>
-                <span className="txt-full">Small choices in timing and sound decide how a piece feels.</span>
-                <span className="txt-short">Timing and sound shape the feel.</span>
-              </p>
-            </div>
-            <div className="power-cats">
-              <h4>Built to perform</h4>
-              <p>
-                <span className="txt-full">Content that is meaningful and effective, not only good-looking.</span>
-                <span className="txt-short">Effective, not just good-looking.</span>
-              </p>
-            </div>
-          </div>
-        </div>
-        
-        <div className="footer2">
-          <div className="footer2-left">
-            <h3>Let's make<br /> something people<br/> <span>remember.</span></h3>
-            <p>Tell me about your project and I'll get back to you.</p>
-            <div className="buttons">
-              <a href="/#contact" className="cta cta-primary" type="button">
-                <div className="cta-layer">
-                  <span>Email me <Arrow /></span>
-                </div>
-                <div className="cta-layer">
-                  <span>Let's talk <Arrow /></span>
-                </div>
-              </a>
-
-              <Link to="/works" className="cta cta-secondary" type="button">
-                <div className="cta-layer">
-                  <span>View my work <Arrow /></span>
-                </div>
-                <div className="cta-layer">
-                  <span>Enjoy <Arrow /></span>
-                </div>
-              </Link>
-            </div>
-          </div>
-          <div className="footer2-right">
-            <TestimonialWall />
           </div>
         </div>
       </div>

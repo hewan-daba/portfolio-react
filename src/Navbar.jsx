@@ -67,9 +67,9 @@ function Navbar() {
         </button>
         <div className="menu" id="site-menu">
           <nav className="nav">
-            <NavLink to="/" onClick={close}>Home</NavLink>
-            <NavLink to="/about"onClick={close}>About</NavLink>
-            <NavLink to="/works"onClick={close}>Works</NavLink>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#works">Works</a>
           </nav>
           <a href={contactHref} className="contact" onClick={handleContactClick}>
             <ShiningHeadline baseColor="white" shineColor="#ff0000" duration={3}>
