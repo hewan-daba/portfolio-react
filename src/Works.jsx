@@ -205,7 +205,6 @@ function Works() {
         </div>
         {/* new footer (replaces the old "Have a project in mind?" block) */}
         <div style={{ marginTop: 96 }}>
-          <Footer />
         </div>
       </div>
     </div>
